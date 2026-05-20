@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+layoutlmv3-cord/
+data/
+*.egg-info/

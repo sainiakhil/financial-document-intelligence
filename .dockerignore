@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.git/
+notebooks/
+*.png
+*.jpg
+*.jpeg
+*.tiff
+Screenshot*/
+pushing _preprocessor_file_to_hf.py
+eval/results.json
